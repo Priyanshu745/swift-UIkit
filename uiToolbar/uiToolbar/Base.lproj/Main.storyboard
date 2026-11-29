@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="uiToolbar" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZzB-Dh-a3W">
+                                <rect key="frame" x="0.0" y="774" width="393" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="FPf-q3-862"/>
+                                    <constraint firstAttribute="width" secondItem="ZzB-Dh-a3W" secondAttribute="height" multiplier="393:44" id="w0e-kT-HoK"/>
+                                </constraints>
+                                <items>
+                                    <barButtonItem title="ADD" id="L00-IV-m3A">
+                                        <connections>
+                                            <action selector="addTapped:" destination="BYZ-38-t0r" id="Dww-1H-1ve"/>
+                                        </connections>
+                                    </barButtonItem>
+                                    <barButtonItem title="EDIT" id="56P-XA-JqR">
+                                        <connections>
+                                            <action selector="editTapped:" destination="BYZ-38-t0r" id="c0a-A9-WkK"/>
+                                        </connections>
+                                    </barButtonItem>
+                                    <barButtonItem title="DELETE" id="SxM-R3-ufJ">
+                                        <connections>
+                                            <action selector="deleteTapped:" destination="BYZ-38-t0r" id="SWQ-Ji-P28"/>
+                                        </connections>
+                                    </barButtonItem>
+                                </items>
+                            </toolbar>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="J3a-NW-WCt">
+                                <rect key="frame" x="20" y="222" width="353" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="21" id="6Uo-KO-ZzC"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="J3a-NW-WCt" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="163" id="31u-G0-Pdn"/>
+                            <constraint firstItem="J3a-NW-WCt" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="6LM-wQ-yFD"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="J3a-NW-WCt" secondAttribute="trailing" constant="20" id="6TX-Wc-WA0"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="ZzB-Dh-a3W" secondAttribute="bottom" id="8iM-gB-MzG"/>
+                            <constraint firstItem="ZzB-Dh-a3W" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="9vE-c2-FGu"/>
+                            <constraint firstItem="ZzB-Dh-a3W" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="Gmk-Vf-8me"/>
+                            <constraint firstItem="ZzB-Dh-a3W" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="h2w-9A-tdj"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="statusLabel" destination="J3a-NW-WCt" id="UlB-cQ-m4J"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-47" y="111"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
